@@ -1,2 +1,10 @@
 # Project Overview
 The aim of this project is to enhance the layout capabilities of [Cytoscape](https://cytoscape.org/), an open-source software platform renowned for visualizing complex networks and integrating them with attribute data. While Cytoscape offers a plethora of automatic layout algorithms such as hierarchical, circular, force-directed, and CoSE (Compound Spring Embedder), it lacks support for certain advanced layouts available in its sister project, [Cytoscape.js](https://js.cytoscape.org/). These layouts, including fCoSE, CoLa, and CiSE, offer features and functionalities that are not present in the layouts currently supported by Cytoscape. Therefore, the project's focal point is to bridge this gap by implementing a Cytoscape layout plugin that extends its capabilities to include layouts supported by Cytoscape.js via [SyBLaRS](https://github.com/iVis-at-Bilkent/syblars), a web-service suitable for this purpose. By incorporating these additional layouts, users will benefit from a broader range of options for organizing and visualizing networks, enabling more sophisticated analyses and insights into complex biological and computational systems.
+
+## Products
+- The code for the plugin can be found [here](https://github.com/tushar-c23/CytoJSLayout).
+- The release for the plugin can be found [here](https://github.com/tushar-c23/CytoJSLayout/releases).
+
+## How to
+- Installation instructions can be found [here](https://github.com/tushar-c23/CytoJSLayout?tab=readme-ov-file#install)
+- Instructions to build the code locally can be found [here](https://github.com/tushar-c23/CytoJSLayout?tab=readme-ov-file#build).
