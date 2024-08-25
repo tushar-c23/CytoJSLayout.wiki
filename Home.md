@@ -9,7 +9,7 @@ This plugin was developed as a part of GSoC 2024 during the period of May 2024 -
 - All the proposed layouts were added to Cytoscape.
 - User friendly user interface with all supported layout options were added to cytoscape.
 
-### Challenges
+### Challenges and learning
 - Setup of cytoscape development environment was challenging at the start due to dependency management and version mismatches.
 - Generating layout export in JSON format.
 - Fetching the nodes' width and height and adding it to the exported JSON data.
