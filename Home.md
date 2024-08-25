@@ -3,7 +3,17 @@ The aim of this project is to enhance the layout capabilities of [Cytoscape](htt
 
 ## GSoC Project
 This plugin was developed as a part of GSoC 2024 during the period of May 2024 - August 2024 as a medium project under mentor Hasan Balci.
-[Here](https://docs.google.com/document/d/1XNpfrmyJSbMZ65sa7f4HPwjWsvVLIXjexl3ZBVBnWKo/edit?usp=sharing) is the meeting record for the duration of the project between the contributor and the mentor. 
+[Here](https://docs.google.com/document/d/1XNpfrmyJSbMZ65sa7f4HPwjWsvVLIXjexl3ZBVBnWKo/edit?usp=sharing) is the meeting record for the duration of the project between the contributor and the mentor.
+
+### Milestones
+- All the proposed layouts were added to Cytoscape.
+- User friendly user interface with all supported layout options were added to cytoscape.
+
+### Challenges
+- Setup of cytoscape development environment was challenging at the start due to dependency management and version mismatches.
+- Generating layout export in JSON format.
+- Fetching the nodes' width and height and adding it to the exported JSON data.
+- Modelling the json data to match the SyBLaRs input format.
 
 ## Products
 - The code for the plugin can be found [here](https://github.com/tushar-c23/CytoJSLayout).
